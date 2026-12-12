@@ -86,19 +86,16 @@ PadMute is a native C++/WinRT application built on WinUI 3 and the Windows App S
 
 ---
 
-## Distribution & Licensing
-
-PadMute is published as a managed application via **AltTab Technologies LLC**, using **MSIX packaging** and **Microsoft Store In-App Purchases (`StoreContext`)** for secure license validation and a durable one-time upgrade.
-
----
-
 ## Get PadMute
 
-* **[Download on the Microsoft Store](https://apps.microsoft.com/detail/9N3NML89KZHQ)** *(Official Release)*
+* **[Get PadMute from the Microsoft Store](https://apps.microsoft.com/detail/9N3NML89KZHQ?referrer=appbadge&mode=full)**
+* Website: [alttabtech.com/padmute](https://alttabtech.com/padmute)
 * Support: [support@alttabtech.com](mailto:support@alttabtech.com)
+
+PadMute is published by **AltTab Technologies LLC** on the Microsoft Store as an MSIX package, with Pro licensing through **Microsoft Store in-app purchases** (`StoreContext`).
 
 ---
 
-*Microsoft, Xbox and the Microsoft Store logo are trademarks of the Microsoft group of companies. PlayStation, DualSense and DualShock are trademarks of Sony Interactive Entertainment. Nintendo Switch is a trademark of Nintendo. PadMute is not affiliated with or endorsed by these companies.*
-
 *Developed by [AltTab Technologies LLC](https://alttabtech.com)*
+
+*Microsoft, Xbox and the Microsoft Store logo are trademarks of the Microsoft group of companies. PlayStation, DualSense and DualShock are trademarks of Sony Interactive Entertainment. Nintendo Switch is a trademark of Nintendo. PadMute is not affiliated with or endorsed by these companies.*
