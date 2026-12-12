@@ -9,10 +9,15 @@
 </p>
 
 <p align="center">
-  <a href="https://apps.microsoft.com/detail/9N3NML89KZHQ">
-    <img src="https://img.shields.io/badge/Microsoft-Store-blue?style=for-the-badge&logo=microsoft" alt="Download from Microsoft Store"/>
+  <a href="https://apps.microsoft.com/detail/9N3NML89KZHQ?referrer=appbadge&mode=full">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://get.microsoft.com/images/en-us%20light.svg">
+      <img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200" alt="Get PadMute from Microsoft"/>
+    </picture>
   </a>
-  &nbsp;
+</p>
+
+<p align="center">
   <a href="https://www.microsoft.com/">
     <img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-lightgrey?style=for-the-badge&logo=windows" alt="Platform"/>
   </a>
@@ -94,6 +99,6 @@ PadMute is published as a managed application via **AltTab Technologies LLC**, u
 
 ---
 
-*Xbox is a trademark of Microsoft. PlayStation, DualSense and DualShock are trademarks of Sony Interactive Entertainment. Nintendo Switch is a trademark of Nintendo. PadMute is not affiliated with or endorsed by these companies.*
+*Microsoft, Xbox and the Microsoft Store logo are trademarks of the Microsoft group of companies. PlayStation, DualSense and DualShock are trademarks of Sony Interactive Entertainment. Nintendo Switch is a trademark of Nintendo. PadMute is not affiliated with or endorsed by these companies.*
 
 *Developed by [AltTab Technologies LLC](https://alttabtech.com)*
